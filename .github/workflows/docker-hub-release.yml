@@ -1,4 +1,5 @@
 # Copied from https://github.com/matrix-org/matrix-bifrost/blob/develop/.github/workflows/docker-hub-release.yml
+# This is duplicated with docker-hub-latest.yml the only difference is the tag and hook
 
 name: "Docker Hub - Release"
 
@@ -45,4 +46,3 @@ jobs:
           push: true
           tags: |
             ${{ env.DOCKER_NAMESPACE }}/draupnir:${{ env.RELEASE_VERSION }}
-            ${{ env.DOCKER_NAMESPACE }}/draupnir:latest
